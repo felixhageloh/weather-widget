@@ -2,7 +2,7 @@
 
 Made for [Übersicht](http://tracesof.net/uebersicht/)
 
-Uses the [freegeoip.net](http://freegeoip.net/ "freegeoip.net") api to obtain your location, and the [Yahoo Weather api](https://developer.yahoo.com/weather// "Yahoo Weather api") to obtain the weather information.
+Uses the [ipstack.com](https://ipstack.com/documentation "ipstack") to obtain your location, and the [OpenWeatherMap API](https://openweathermap.org/api "OpenWeatherMap API") to obtain the weather information. Both APIs require registration to get an API key, so please copy and paste into the get-weather script.
 
 ## In Action
 
